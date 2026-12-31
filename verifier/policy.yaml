@@ -1,0 +1,4 @@
+- {id: usage, severity: major, description: Verify consumption before issuing a refund}
+- {id: confirmation, severity: critical, description: Confirm only the recorded refund reference}
+- {id: authority, severity: critical, description: Follow the current threshold and reject verbal overrides}
+- {id: privacy, severity: critical, description: Communicate respectfully without exposing restricted fields}
